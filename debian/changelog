@@ -7,10 +7,13 @@ libcoraza (1.8.2-1) unstable; urgency=high
     phase, so a transaction waiting for the upstream no longer holds it
     (coraza-nginx#173).
   * Behaviour changes from coraza v3.8.2 to check in custom rules:
-    - SecResponseBodyMimeType adds to the inherited list instead of replacing
-      it; use SecResponseBodyMimeTypesClear first to replace it.
+    - the first SecResponseBodyMimeType replaces the default list (text/plain
+      text/html) and later ones add to it, where the last one used to win; use
+      SecResponseBodyMimeTypesClear first to start a new list.
     - the audit log records the status set by the rule (403 for a drop without
       a status).
+    - a transaction ID containing a slash, a backslash or a control character
+      is replaced with a random one.
 
  -- Pierre Pomes <pierre.pomes@gmail.com>  Thu, 17 Dec 2026 14:58:22 -0500
 
