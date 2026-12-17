@@ -230,6 +230,14 @@ func coraza_new_transaction(w C.coraza_waf_t) C.coraza_transaction_t {
 	return C.coraza_transaction_t(cgo.NewHandle(tx))
 }
 
+/**
+ * Creates a new transaction for a WAF instance with a caller-provided ID
+ * @param[in] pointer to valid WAF instance
+ * @param[in] transaction ID. Coraza uses a random ID instead if it is empty or,
+ * since coraza v3.8.2, if it contains a slash, a backslash or a control
+ * character. Audit records then do not carry the caller's ID.
+ * @returns pointer to transaction
+ */
 //export coraza_new_transaction_with_id
 func coraza_new_transaction_with_id(w C.coraza_waf_t, id *C.char) C.coraza_transaction_t {
 	handle := fromRaw[*WafHandle](w)

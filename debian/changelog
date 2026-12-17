@@ -1,3 +1,22 @@
+libcoraza (1.8.2-1) unstable; urgency=high
+
+  * New upstream release 1.8.2.
+  * Build against coraza v3.8.2 (was v3.8.1), a security release that fixes
+    99 advisories (4 high, 94 medium, 1 low).
+  * coraza v3.8.2 also empties the transformation cache at the end of each
+    phase, so a transaction waiting for the upstream no longer holds it
+    (coraza-nginx#173).
+  * Behaviour changes from coraza v3.8.2 to check in custom rules:
+    - the first SecResponseBodyMimeType replaces the default list (text/plain
+      text/html) and later ones add to it, where the last one used to win; use
+      SecResponseBodyMimeTypesClear first to start a new list.
+    - the audit log records the status set by the rule (403 for a drop without
+      a status).
+    - a transaction ID containing a slash, a backslash or a control character
+      is replaced with a random one.
+
+ -- Pierre Pomes <pierre.pomes@gmail.com>  Thu, 17 Dec 2026 14:58:22 -0500
+
 libcoraza (1.8.1-1) unstable; urgency=medium
 
   * New upstream release 1.8.1.
