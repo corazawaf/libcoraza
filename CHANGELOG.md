@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.2](https://github.com/corazawaf/libcoraza/compare/v1.8.1...v1.8.2) (2026-12-17)
+
+
+### Bug Fixes
+
+* update coraza to v3.8.2 ([#146](https://github.com/corazawaf/libcoraza/issues/146)) ([b363e68](https://github.com/corazawaf/libcoraza/commit/b363e683d6f1f46802ce35883a96d07420ec9b74))
+
 ## [1.8.1](https://github.com/corazawaf/libcoraza/compare/v1.8.0...v1.8.1) (2026-11-15)
 
 
