@@ -3,7 +3,7 @@ module github.com/corazawaf/libcoraza
 go 1.26.0
 
 require (
-	github.com/corazawaf/coraza/v3 v3.8.2
+	github.com/corazawaf/coraza/v3 v3.9.0
 	golang.org/x/exp v0.0.0-20261014143641-f0251eb4aa3e
 	golang.org/x/sync v0.25.0
 )
