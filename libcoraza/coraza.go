@@ -22,8 +22,8 @@ package main
 // macros, because they describe the header that was compiled against and not
 // the library that ends up loaded. Call coraza_version_num() instead.
 #define LIBCORAZA_VERSION_MAJOR 1 // x-release-please-major
-#define LIBCORAZA_VERSION_MINOR 8 // x-release-please-minor
-#define LIBCORAZA_VERSION_PATCH 2 // x-release-please-patch
+#define LIBCORAZA_VERSION_MINOR 9 // x-release-please-minor
+#define LIBCORAZA_VERSION_PATCH 0 // x-release-please-patch
 #define LIBCORAZA_VERSION_NUM   (LIBCORAZA_VERSION_MAJOR * 10000 + \
                                  LIBCORAZA_VERSION_MINOR * 100   + \
                                  LIBCORAZA_VERSION_PATCH)

@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.9.0](https://github.com/corazawaf/libcoraza/compare/v1.8.2...v1.9.0) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/corazawaf/coraza/v3 to v3.9.0 in go.mod ([#149](https://github.com/corazawaf/libcoraza/issues/149)) ([b3fc947](https://github.com/corazawaf/libcoraza/commit/b3fc947f5d03418a9ec8c01302a6d10fb3d4d144))
+
+
+### Miscellaneous Chores
+
+* debian/changelog for 1.9.0 ([#151](https://github.com/corazawaf/libcoraza/issues/151)) ([37d8314](https://github.com/corazawaf/libcoraza/commit/37d8314fac8ff78dc12e1711b409aa6b742c0564))
+
 ## [1.8.2](https://github.com/corazawaf/libcoraza/compare/v1.8.1...v1.8.2) (2026-12-17)
 
 
