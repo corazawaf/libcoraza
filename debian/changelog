@@ -1,3 +1,21 @@
+libcoraza (1.9.0-1) unstable; urgency=high
+
+  * New upstream release 1.9.0.
+  * Build against coraza v3.9.0 (was v3.8.2), a security release that fixes
+    18 advisories (1 high, 17 medium), including memory exhaustion while
+    parsing an XML request body.
+  * Behaviour changes from coraza v3.9.0 to check in custom rules:
+    - REQUEST_URI is percent-decoded once; REQUEST_URI_RAW keeps the target
+      as sent.
+    - in @rx, ^ and $ match the start and end of the whole value; use (?m)
+      for per-line anchors.
+    - multipart parsing is stricter: more bodies set MULTIPART_STRICT_ERROR
+      and are refused by rule 200003 of coraza.conf-recommended.
+    - SERVER_NAME is lower case, without port or trailing dot.
+    - with no SecAuditLogParts, the audit log parts default to ABCFHZ.
+
+ -- Pierre Pomes <pierre.pomes@gmail.com>  Tue, 22 Dec 2026 12:00:00 +0000
+
 libcoraza (1.8.2-1) unstable; urgency=high
 
   * New upstream release 1.8.2.
